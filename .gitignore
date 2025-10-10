@@ -1,2 +1,4 @@
 /server/.env
 /.VSCodeCounter
+config.bat
+node_modules

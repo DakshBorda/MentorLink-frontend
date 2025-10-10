@@ -40,9 +40,9 @@
     "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "dev": "craco start",
-    "build": "npm run build",
+    "start": "node init && react-scripts start",
+    "dev": "node init && craco start",
+    "build": "node init && npm run build",
     "test": "craco test",
     "eject": "react-scripts eject"
   },
