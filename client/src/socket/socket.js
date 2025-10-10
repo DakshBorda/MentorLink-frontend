@@ -1,7 +1,7 @@
 import io from "socket.io-client";
 import React from "react";
 
-const ENDPOINT = "";
+const ENDPOINT = "https://mentorlink-backend-sb6f.onrender.com";
 
 // var socket;
 
