@@ -16,6 +16,12 @@ const ENDPOINT = "https://mentorlink-backend-sb6f.onrender.com";
 
 // export default connectSocket;
 
-export const socket = io(ENDPOINT);
+// export const socket = io(ENDPOINT);
 
-export const SocketContext = React.createContext();
+// export const SocketContext = React.createContext();
+
+
+export const socket = io(ENDPOINT, {
+  transports: ["websocket", "polling"],
+  autoConnect: true
+});
